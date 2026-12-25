@@ -15,7 +15,7 @@ const projects = [
     name: "RNPL Season 2",
     category: "Client Project",
     description:
-      "Created a tournament landing page with the original poster, event details, ₹300 registration fee and 1 January 2027 deadline. Registration and payment run through an external system, with an admin dashboard for verification.",
+      "A tournament landing page with the original poster, event details, Registration, payment system and admin dashboard",
     tech: ["React", "CSS", "Firebase", "Apps Script"],
     status: "Completed",
     statusClass: "completed",

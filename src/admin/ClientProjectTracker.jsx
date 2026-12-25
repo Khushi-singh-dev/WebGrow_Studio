@@ -219,7 +219,7 @@ function ClientProjectTracker() {
     <section className="project-tracker-section" aria-labelledby="project-tracker-title">
       <div className="project-tracker-header">
         <div>
-          <span className="dashboard-eyebrow">PHASE 4 · PROJECT TRACKING</span>
+          <span className="dashboard-eyebrow">PROJECT TRACKING</span>
           <h2 id="project-tracker-title">Client Projects</h2>
           <p>
             Track agreed projects, current status, next milestone and target date.
