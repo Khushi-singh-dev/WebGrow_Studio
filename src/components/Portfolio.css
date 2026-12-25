@@ -1,0 +1,473 @@
+
+/* =================================
+   PORTFOLIO SECTION
+================================= */
+
+.portfolio {
+  padding: 100px 8%;
+  background: #0b1220;
+}
+
+.portfolio-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* =================================
+   SECTION HEADING
+================================= */
+
+.portfolio-heading {
+  max-width: 680px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.portfolio-tag {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid rgba(79, 140, 255, 0.3);
+  border-radius: 30px;
+  background: rgba(79, 140, 255, 0.1);
+  color: #91b8ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.portfolio-heading h2 {
+  margin: 20px 0 16px;
+  color: #ffffff;
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1.2;
+  letter-spacing: -1.5px;
+}
+
+.portfolio-heading h2 span {
+  color: #4f8cff;
+}
+
+.portfolio-heading p {
+  max-width: 570px;
+  margin: 0 auto;
+  color: #a8b5cc;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =================================
+   PROJECT GRID
+================================= */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* =================================
+   PROJECT CARD
+================================= */
+
+.project-card {
+  overflow: hidden;
+  border: 1px solid #263650;
+  border-radius: 16px;
+  background: #ffffff;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #4f8cff;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+/* =================================
+   PROJECT PREVIEW
+================================= */
+
+.project-preview {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 225px;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.rnpl-preview {
+  background: linear-gradient(135deg, #172d50, #2563a5);
+}
+
+.mahatour-preview {
+  background: linear-gradient(135deg, #164e63, #0f766e);
+}
+
+.webgrow-preview {
+  background: linear-gradient(135deg, #1e293b, #334f85);
+}
+
+/* Browser Mockup */
+
+.preview-browser {
+  position: relative;
+  width: 100%;
+  max-width: 310px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .preview-browser {
+  transform: scale(1.035);
+}
+
+.preview-browser-top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 10px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.preview-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.preview-dots span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #94a3b8;
+}
+
+.preview-dots span:first-child {
+  background: #fb7185;
+}
+
+.preview-dots span:nth-child(2) {
+  background: #fbbf24;
+}
+
+.preview-dots span:last-child {
+  background: #4ade80;
+}
+
+.preview-address {
+  flex: 1;
+  overflow: hidden;
+  color: #64748b;
+  font-size: 8px;
+  text-align: center;
+}
+
+.preview-browser-top > svg {
+  color: #64748b;
+}
+
+/* Preview Screen */
+
+.preview-screen {
+  position: relative;
+  min-height: 145px;
+  overflow: hidden;
+  padding: 15px 17px;
+  background: linear-gradient(135deg, #f8fafc, #eaf1ff);
+}
+
+.preview-brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.preview-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 190px;
+  margin-top: 17px;
+}
+
+.preview-copy > span {
+  color: #2563eb;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.preview-copy h3 {
+  margin-top: 6px;
+  color: #0b1220;
+  font-size: 17px;
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.preview-action {
+  width: 65px;
+  height: 16px;
+  margin-top: 11px;
+  border-radius: 4px;
+  background: #2563eb;
+}
+
+/* Decorative Shapes */
+
+.preview-decoration {
+  position: absolute;
+  right: 15px;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.preview-decoration div {
+  width: 28px;
+  height: 50px;
+  border-radius: 5px;
+  background: rgba(79, 140, 255, 0.17);
+}
+
+.preview-decoration div:nth-child(2) {
+  height: 75px;
+  background: rgba(79, 140, 255, 0.28);
+}
+
+.preview-decoration div:nth-child(3) {
+  height: 38px;
+}
+
+/* =================================
+   PROJECT INFORMATION
+================================= */
+
+.project-info {
+  padding: 24px;
+}
+
+.project-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.project-category {
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.project-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 750;
+}
+
+.project-status.completed {
+  background: #e7f7ee;
+  color: #15803d;
+}
+
+.project-status.in-progress {
+  background: #fff4dc;
+  color: #a16207;
+}
+
+.project-info h3 {
+  margin: 17px 0 10px;
+  color: #0b1220;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.project-description {
+  min-height: 83px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =================================
+   TECHNOLOGY TAGS
+================================= */
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 19px;
+}
+
+.project-tech span {
+  padding: 7px 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background: #f8fafc;
+  color: #475569;
+  font-size: 10px;
+  font-weight: 650;
+}
+
+/* =================================
+   PROJECT LINK
+================================= */
+
+.project-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 23px;
+  padding-top: 17px;
+  border-top: 1px solid #edf0f5;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: gap 0.25s ease;
+}
+
+.project-link:hover {
+  gap: 13px;
+}
+
+/* =================================
+   BOTTOM CTA
+================================= */
+
+.portfolio-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 55px;
+  padding: 32px 35px;
+  border: 1px solid #34445f;
+  border-radius: 15px;
+  background: #111c32;
+}
+
+.portfolio-bottom > div > span {
+  color: #91b8ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.portfolio-bottom h3 {
+  margin: 10px 0;
+  color: #ffffff;
+  font-size: 21px;
+}
+
+.portfolio-bottom p {
+  color: #a8b5cc;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.portfolio-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-shrink: 0;
+  padding: 14px 21px;
+  border-radius: 9px;
+  background: #4f8cff;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.portfolio-cta:hover {
+  background: #3677f5;
+  transform: translateY(-3px);
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 1050px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .portfolio {
+    padding: 75px 6%;
+  }
+
+  .portfolio-heading {
+    margin-bottom: 40px;
+  }
+
+  .portfolio-heading h2 {
+    font-size: 33px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .project-preview {
+    height: 215px;
+  }
+
+  .project-description {
+    min-height: auto;
+  }
+
+  .portfolio-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .portfolio-cta {
+    width: 100%;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card,
+  .preview-browser,
+  .project-link,
+  .portfolio-cta {
+    transition: none;
+  }
+
+  .project-card:hover,
+  .project-card:hover .preview-browser,
+  .portfolio-cta:hover {
+    transform: none;
+  }
+}

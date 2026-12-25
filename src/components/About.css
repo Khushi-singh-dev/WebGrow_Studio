@@ -1,0 +1,410 @@
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+  padding: 100px 8%;
+  background: #f5f8ff;
+}
+
+.about-container {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 75px;
+}
+
+/* =================================
+   ABOUT TEXT
+================================= */
+
+.about-tag {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid #d7e5ff;
+  border-radius: 30px;
+  background: #eaf1ff;
+  color: #2563eb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.about-text h2 {
+  margin: 22px 0 20px;
+  color: #0b1220;
+  font-size: clamp(34px, 4vw, 47px);
+  line-height: 1.2;
+  letter-spacing: -1.6px;
+  font-weight: 800;
+}
+
+.about-text h2 span {
+  color: #3677f5;
+}
+
+.about-intro {
+  color: #334155;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.9;
+}
+
+.about-description {
+  margin-top: 15px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =================================
+   HIGHLIGHTS
+================================= */
+
+.about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 27px;
+}
+
+.about-highlight {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.about-highlight svg {
+  flex-shrink: 0;
+  color: #2563eb;
+}
+
+/* =================================
+   CTA BUTTON
+================================= */
+
+.about-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 15px 22px;
+  border-radius: 9px;
+  background: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 750;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.18);
+  transition: all 0.25s ease;
+}
+
+.about-cta:hover {
+  background: #1d4ed8;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.25);
+}
+
+/* =================================
+   ABOUT VISUAL
+================================= */
+
+.about-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 420px;
+}
+
+.about-visual-glow {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: #93baff;
+  filter: blur(100px);
+  opacity: 0.3;
+}
+
+.about-main-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 410px;
+  min-height: 340px;
+  padding: 38px;
+  overflow: hidden;
+  border: 1px solid #34445f;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #111c32, #0b1220);
+  box-shadow: 0 25px 55px rgba(11, 18, 32, 0.18);
+}
+
+.about-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  border: 1px solid rgba(79, 140, 255, 0.3);
+  border-radius: 15px;
+  background: rgba(79, 140, 255, 0.12);
+  color: #79aaff;
+}
+
+.about-card-label {
+  display: block;
+  margin-top: 28px;
+  color: #91b8ff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.about-main-card h3 {
+  margin-top: 15px;
+  color: #ffffff;
+  font-size: 29px;
+  line-height: 1.35;
+  letter-spacing: -0.8px;
+}
+
+.about-main-card h3 span {
+  color: #4f8cff;
+}
+
+.about-main-card > p {
+  max-width: 290px;
+  margin-top: 15px;
+  color: #a8b5cc;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.about-card-line {
+  height: 1px;
+  margin-top: 25px;
+  background: rgba(148, 163, 184, 0.2);
+}
+
+.about-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 17px;
+}
+
+.about-card-footer > span:first-child {
+  color: #91a0b8;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.about-code-symbol {
+  color: #4f8cff;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+/* Floating Note */
+
+.about-floating-note {
+  position: absolute;
+  right: -15px;
+  bottom: 28px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px 17px;
+  border: 1px solid #dce7fa;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+}
+
+.about-floating-note > svg {
+  color: #2563eb;
+}
+
+.about-floating-note strong,
+.about-floating-note span {
+  display: block;
+}
+
+.about-floating-note strong {
+  color: #0b1220;
+  font-size: 12px;
+}
+
+.about-floating-note span {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 10px;
+}
+
+/* =================================
+   VALUES CARDS
+================================= */
+
+.about-values {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 85px;
+}
+
+.about-value-card {
+  padding: 27px;
+  border: 1px solid #e2e8f0;
+  border-radius: 15px;
+  background: #ffffff;
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-value-card:hover {
+  transform: translateY(-6px);
+  border-color: #9bbcff;
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.07);
+}
+
+.about-value-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.about-value-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: #eaf1ff;
+  color: #2563eb;
+}
+
+.about-value-top > span {
+  color: #cbd5e1;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.about-value-card h3 {
+  margin-bottom: 11px;
+  color: #0b1220;
+  font-size: 19px;
+}
+
+.about-value-card p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 950px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .about-text {
+    max-width: 700px;
+  }
+
+  .about-visual {
+    min-height: 400px;
+  }
+
+  .about-values {
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 650px) {
+  .about {
+    padding: 75px 6%;
+  }
+
+  .about-text h2 {
+    font-size: 34px;
+  }
+
+  .about-intro {
+    font-size: 14px;
+  }
+
+  .about-description {
+    font-size: 13px;
+  }
+
+  .about-visual {
+    min-height: 370px;
+  }
+
+  .about-main-card {
+    min-height: 320px;
+    padding: 27px;
+  }
+
+  .about-main-card h3 {
+    font-size: 25px;
+  }
+
+  .about-floating-note {
+    right: 0;
+    bottom: 5px;
+    padding: 11px 13px;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 50px;
+  }
+
+  .about-value-card {
+    padding: 23px;
+  }
+}
+
+/* =================================
+   REDUCED MOTION
+================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-cta,
+  .about-value-card {
+    transition: none;
+  }
+
+  .about-cta:hover,
+  .about-value-card:hover {
+    transform: none;
+  }
+}
