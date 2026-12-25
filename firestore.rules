@@ -29,8 +29,8 @@ service cloud.firestore {
         && request.resource.data.email.matches('^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$')
         && request.resource.data.company is string
         && request.resource.data.company.size() <= 150
-        && request.resource.data.service is string
-        && request.resource.data.service in [
+        && request.resource.data["service"] is string
+        && request.resource.data["service"] in [
           "Business Website",
           "E-commerce Website",
           "Landing Page",
