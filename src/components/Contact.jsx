@@ -124,14 +124,13 @@ function Contact() {
           </span>
 
           <h2>
-            Let's Build Something
-            <span> Great Together.</span>
+            Build Your Next
+            <span> Digital Project.</span>
           </h2>
 
           <p className="contact-description">
-            Have an idea or a project in mind?
-            Tell us what you're looking for.
-            Let's turn your vision into a digital experience.
+            Share your goals and requirements using the enquiry form.
+            Email and phone contact details are also listed here.
           </p>
 
           <div className="contact-details">
@@ -143,7 +142,9 @@ function Contact() {
 
               <div>
                 <span>Email</span>
-                <strong>Contact details coming soon</strong>
+                <a href="mailto:khushisatishsingh211@gmail.com">
+                  khushisatishsingh211@gmail.com
+                </a>
               </div>
             </div>
 
@@ -154,7 +155,7 @@ function Contact() {
 
               <div>
                 <span>Phone</span>
-                <strong>Contact details coming soon</strong>
+                <a href="tel:+919137677334">+91 91376 77334</a>
               </div>
             </div>
 
@@ -165,7 +166,7 @@ function Contact() {
 
               <div>
                 <span>Location</span>
-                <strong>India</strong>
+                <strong>Palghar, Maharashtra, India</strong>
               </div>
             </div>
 
@@ -189,9 +190,9 @@ function Contact() {
 
           <div className="contact-form-heading">
             <span>START A PROJECT</span>
-            <h3>Tell us about your idea.</h3>
+            <h3>Share your project idea.</h3>
             <p>
-              Fill out the form below and we'll get back to you.
+              Submit your details to start a project conversation.
             </p>
           </div>
 
@@ -303,7 +304,7 @@ function Contact() {
               <textarea
                 id="contact-message"
                 name="message"
-                placeholder="Tell us about your project, goals and requirements..."
+                placeholder="Describe your project, goals and requirements..."
                 rows={5}
                 value={formData.message}
                 onChange={handleChange}

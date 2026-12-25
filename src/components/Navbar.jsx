@@ -59,7 +59,7 @@ function Navbar() {
           </a>
 
           <a href="#contact" className="nav-cta" onClick={closeMenu}>
-            Let's Talk
+            Contact
             <ArrowUpRight size={17} />
           </a>
         </div>

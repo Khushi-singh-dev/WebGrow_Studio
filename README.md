@@ -10,6 +10,12 @@ The `VITE_FIREBASE_*` values are used by the browser and are included in the bui
 
 Configure the same variables in your hosting provider's build environment before building or deploying the app.
 
+## Admin project tracker
+
+The admin dashboard stores client projects in the Firestore `projects` collection. Project records contain a client name, project name, status, next milestone, optional target date, and update timestamp. The Firestore rules restrict project reads and writes to the configured admin UID and validate these fields.
+
+Publish the updated `firestore.rules` in Firebase before using the tracker on the deployed site. Until then, project access will remain denied.
+
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)

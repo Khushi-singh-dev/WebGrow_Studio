@@ -92,6 +92,19 @@
   overflow-wrap: anywhere;
 }
 
+.contact-detail a {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-detail a:hover {
+  color: #4f8cff;
+}
+
 .contact-bottom-note {
   display: flex;
   align-items: center;

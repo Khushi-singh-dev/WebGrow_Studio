@@ -49,18 +49,17 @@ function WhyChooseUs() {
         <div className="why-heading">
 
           <span className="why-tag">
-            WHY WORK WITH US
+            THE WEBGROW APPROACH
           </span>
 
           <h2>
-            What Makes Us
+            What Makes WebGrow Studio
             <span> Different?</span>
           </h2>
 
           <p>
-            We combine thoughtful design, modern technology
-            and practical solutions to help bring your
-            digital ideas to life.
+            Thoughtful design, modern technology and practical
+            solutions shape each digital project.
           </p>
 
         </div>
@@ -102,7 +101,7 @@ function WhyChooseUs() {
           </p>
 
           <a href="#contact">
-            Let's Talk
+            Get in Touch
             <ArrowUpRight size={18} />
           </a>
 

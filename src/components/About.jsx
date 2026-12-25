@@ -13,23 +13,23 @@ const aboutItems = [
   {
     number: "01",
     icon: Target,
-    title: "Our Mission",
+    title: "Mission",
     description:
       "To help businesses and individuals establish a strong online presence through thoughtful design and useful digital solutions."
   },
   {
     number: "02",
     icon: Lightbulb,
-    title: "Our Vision",
+    title: "Vision",
     description:
       "To make modern web experiences more accessible by turning ideas into simple, engaging and practical digital products."
   },
   {
     number: "03",
     icon: Rocket,
-    title: "Our Approach",
+    title: "Approach",
     description:
-      "We focus on understanding your requirements, creating user-friendly designs and building reliable web solutions."
+      "Projects focus on understanding requirements, creating user-friendly designs and building reliable web solutions."
   }
 ];
 
@@ -59,17 +59,17 @@ function About() {
             </h2>
 
             <p className="about-intro">
-              Every great digital experience starts with an idea.
-              At WebGrow Studio, we help turn those ideas into
-              modern, functional and engaging websites.
+              WebGrow Studio is based in Palghar, Maharashtra.
+              Khushi Singh, a Full Stack Developer, builds responsive
+              websites and practical digital solutions for businesses.
             </p>
 
             <p className="about-description">
-              We focus on creating responsive business websites,
+              WebGrow Studio offers responsive business websites,
               landing pages, e-commerce experiences and custom
-              web applications that align with your goals.
-              Our approach combines thoughtful design,
-              practical functionality and reliable development.
+              web applications aligned with each client's goals.
+              Each project combines thoughtful design, practical
+              functionality and reliable development.
             </p>
 
             {/* Highlights */}
@@ -83,7 +83,7 @@ function About() {
             </div>
 
             <a href="#contact" className="about-cta">
-              Let's Work Together
+              Start a Conversation
               <ArrowUpRight size={18} />
             </a>
           </div>
@@ -98,7 +98,7 @@ function About() {
               </div>
 
               <span className="about-card-label">
-                OUR PHILOSOPHY
+                WEBGROW APPROACH
               </span>
 
               <h3>

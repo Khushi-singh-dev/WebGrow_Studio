@@ -51,7 +51,7 @@ function Services() {
 
         {/* Section Heading */}
         <div className="section-heading">
-          <span className="section-tag">WHAT WE DO</span>
+          <span className="section-tag">SERVICES</span>
 
           <h2>
             Digital Solutions
@@ -60,9 +60,9 @@ function Services() {
           </h2>
 
           <p>
-            From your first website to custom digital solutions,
-            we create experiences that help your business stand out
-            and grow online.
+            WebGrow Studio builds business websites, landing pages,
+            online stores and custom digital solutions around each
+            project's goals.
           </p>
         </div>
 
@@ -112,12 +112,12 @@ function Services() {
           <div>
             <h3>Have a different project in mind?</h3>
             <p>
-              Let's discuss your idea and find the right digital solution.
+              Discuss your idea and find the right digital solution.
             </p>
           </div>
 
           <a href="#contact" className="services-cta">
-            Let's Talk
+            Contact WebGrow Studio
             <ArrowUpRight size={17} />
           </a>
         </div>

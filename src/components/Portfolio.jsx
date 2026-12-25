@@ -13,42 +13,63 @@ import "./Portfolio.css";
 const projects = [
   {
     name: "RNPL Season 2",
-    category: "Tournament Website",
+    category: "Client Project",
     description:
-      "A tournament website featuring player registration, payment reference submission and an owner admin dashboard.",
+      "Created a tournament landing page with the original poster, event details, ₹300 registration fee and 1 January 2027 deadline. Registration and payment run through an external system, with an admin dashboard for verification.",
     tech: ["React", "CSS", "Firebase", "Apps Script"],
     status: "Completed",
+    statusClass: "completed",
+    url: "https://rehmat-nagar-premier-league-season-2.vercel.app/",
     icon: Trophy,
     previewClass: "rnpl-preview",
     previewTitle: "RNPL",
-    previewSubtitle: "SEASON 02",
-    previewDescription: "The Game. The Passion. The League."
+    previewSubtitle: "TOURNAMENT LANDING PAGE",
+    previewDescription: "Registration & payment details"
   },
   {
     name: "MahaTour",
-    category: "Travel Website",
+    category: "College Competition",
     description:
-      "A travel-focused website created for a college web designing competition, featuring an engaging travel experience.",
+      "A two-hour travel website project created for a college web-design competition.",
     tech: ["HTML", "CSS", "JavaScript"],
     status: "Completed",
+    statusClass: "completed",
+    url: "https://khushi-singh-dev.github.io/MahaTour/",
     icon: Globe,
     previewClass: "mahatour-preview",
     previewTitle: "MahaTour",
-    previewSubtitle: "EXPLORE MAHARASHTRA",
-    previewDescription: "Discover. Explore. Experience."
+    previewSubtitle: "COLLEGE COMPETITION",
+    previewDescription: "Tourism across Maharashtra"
+  },
+  {
+    name: "My Portfolio",
+    category: "Personal Portfolio",
+    description:
+      "A personal portfolio presenting Khushi Singh's profile, skills, projects and achievements.",
+    tech: [],
+    status: "Completed",
+    statusClass: "completed",
+    url: "https://myportfolio-six-zeta-87.vercel.app/",
+    icon: Code2,
+    previewClass: "webgrow-preview",
+    previewTitle: "Khushi Singh",
+    previewSubtitle: "FULL STACK DEVELOPER",
+    previewDescription: "Skills, projects & achievements"
   },
   {
     name: "WebGrow Studio",
     category: "Agency Website",
     description:
-      "Our digital agency website, designed to showcase services, projects and manage potential client enquiries.",
+      "The live WebGrow Studio website, presenting services and collecting project enquiries.",
     tech: ["React", "Vite", "CSS", "Firebase"],
-    status: "In Progress",
+    status: "Live",
+    statusClass: "live",
+    url: "https://web-grow-studio.vercel.app/",
     icon: LayoutDashboard,
     previewClass: "webgrow-preview",
     previewTitle: "WebGrow",
-    previewSubtitle: "DIGITAL SOLUTIONS",
-    previewDescription: "Build Your Online Future."
+    previewSubtitle: "WEB DEVELOPMENT · PALGHAR",
+    previewDescription: "Websites & digital solutions"
   }
 ];
 
@@ -59,7 +80,7 @@ function Portfolio() {
 
         {/* Section Heading */}
         <div className="portfolio-heading">
-          <span className="portfolio-tag">OUR WORK</span>
+          <span className="portfolio-tag">SELECTED PROJECTS</span>
 
           <h2>
             Ideas Turned Into
@@ -68,8 +89,8 @@ function Portfolio() {
           </h2>
 
           <p>
-            A selection of projects that showcase our approach
-            to design, development and creating useful digital solutions.
+            Selected client, competition, portfolio and studio projects
+            by Khushi Singh, Full Stack Developer.
           </p>
         </div>
 
@@ -91,9 +112,7 @@ function Portfolio() {
                         <span></span>
                       </div>
 
-                      <span className="preview-address">
-                        {project.name.toLowerCase().replaceAll(" ", "")}.com
-                      </span>
+                      <span className="preview-address">Concept preview</span>
 
                       <ExternalLink size={13} />
                     </div>
@@ -127,13 +146,7 @@ function Portfolio() {
                       {project.category}
                     </span>
 
-                    <span
-                      className={`project-status ${
-                        project.status === "Completed"
-                          ? "completed"
-                          : "in-progress"
-                      }`}
-                    >
+                    <span className={`project-status ${project.statusClass}`}>
                       {project.status}
                     </span>
                   </div>
@@ -144,17 +157,24 @@ function Portfolio() {
                     {project.description}
                   </p>
 
-                  <div className="project-tech">
-  {project.tech.map((technology) => (
-    <span key={technology}>
-      <Code2 size={12} />
-      {technology}
-    </span>
-  ))}
-</div>
+                  {project.tech.length > 0 && (
+                    <div className="project-tech">
+                      {project.tech.map((technology) => (
+                        <span key={technology}>
+                          <Code2 size={12} />
+                          {technology}
+                        </span>
+                      ))}
+                    </div>
+                  )}
 
-                  <a href="#contact" className="project-link">
-                    Discuss a Similar Project
+                  <a
+                    href={project.url}
+                    className="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View Live Project
                     <ArrowUpRight size={17} />
                   </a>
 
@@ -168,9 +188,9 @@ function Portfolio() {
         <div className="portfolio-bottom">
           <div>
             <span>HAVE AN IDEA?</span>
-            <h3>Let's create something amazing together.</h3>
+            <h3>Create something that works for your business.</h3>
             <p>
-              Tell us about your project and let's bring your idea to life.
+              Share your project details to discuss a practical solution.
             </p>
           </div>
 

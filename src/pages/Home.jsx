@@ -15,7 +15,7 @@ function Home() {
             </span>
 
             <h1>
-              We Build Digital
+              Digital
               <br />
               Experiences That
               <br />
@@ -23,9 +23,8 @@ function Home() {
             </h1>
 
             <p className="hero-description">
-              From stunning websites to powerful digital experiences,
-              we help businesses build their online presence and turn
-              ideas into reality.
+              WebGrow Studio helps businesses build their online presence
+              with responsive websites and practical digital solutions.
             </p>
 
             <div className="hero-buttons">
@@ -35,7 +34,7 @@ function Home() {
               </a>
 
               <a href="#portfolio" className="secondary-btn">
-                Explore Our Work
+                Explore Projects
                 <span>→</span>
               </a>
             </div>
@@ -60,7 +59,7 @@ function Home() {
                   <span></span>
                 </div>
 
-                <span className="preview-label">LIVE PREVIEW</span>
+                <span className="preview-label">DESIGN PREVIEW</span>
               </div>
 
               <div className="preview-content">
@@ -144,7 +143,7 @@ function Home() {
 
           <div className="stat-item">
             <h3>Client First</h3>
-            <p>Our Priority</p>
+            <p>Client Focus</p>
           </div>
         </div>
       </section>

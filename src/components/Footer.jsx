@@ -37,7 +37,7 @@ function Footer() {
           </p>
 
           <a href="#contact" className="footer-cta">
-            Let's Work Together
+            Start a Project
             <ArrowUpRight size={17} />
           </a>
 
@@ -52,7 +52,7 @@ function Footer() {
           <a href="#home">Home</a>
           <a href="#services">Services</a>
           <a href="#portfolio">Portfolio</a>
-          <a href="#about">About Us</a>
+          <a href="#about">About</a>
           <a href="#contact">Contact</a>
 
         </div>
@@ -61,7 +61,7 @@ function Footer() {
 
         <div className="footer-links">
 
-          <h3>Our Services</h3>
+          <h3>Services</h3>
 
           <a href="#services">Business Websites</a>
           <a href="#services">E-commerce Websites</a>
@@ -78,7 +78,7 @@ function Footer() {
 
           <p>
             Have an idea you'd like to bring to life?
-            We'd love to hear about it.
+            Share it through the project enquiry form.
           </p>
 
           <a href="#contact" className="footer-contact-link">

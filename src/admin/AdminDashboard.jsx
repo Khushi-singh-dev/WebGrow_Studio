@@ -35,6 +35,7 @@ import {
 } from "lucide-react";
 
 import "./AdminDashboard.css";
+import ClientProjectTracker from "./ClientProjectTracker";
 
 function AdminDashboard() {
   const [enquiries, setEnquiries] = useState([]);
@@ -238,9 +239,9 @@ function AdminDashboard() {
 
 Thank you for contacting WebGrow Studio.
 
-We have received your enquiry regarding ${service}.
+WebGrow Studio has received your enquiry regarding ${service}.
 
-We would be happy to discuss your project further.
+WebGrow Studio is available to discuss your project further.
 
 Best regards,
 WebGrow Studio`
@@ -351,7 +352,7 @@ WebGrow Studio`
             <h1>Admin Dashboard</h1>
 
             <p>
-              Manage your client enquiries and track project requests.
+              Manage enquiries and track client projects.
             </p>
           </div>
 
@@ -399,7 +400,7 @@ WebGrow Studio`
             </div>
 
             <h3>{contactedCount}</h3>
-            <p>Clients contacted</p>
+            <p>Enquiries contacted</p>
           </div>
 
           <div className="dashboard-card completed-card">
@@ -411,7 +412,7 @@ WebGrow Studio`
             </div>
 
             <h3>{completedCount}</h3>
-            <p>Completed requests</p>
+            <p>Completed enquiries</p>
           </div>
 
         </div>
@@ -649,6 +650,8 @@ WebGrow Studio`
           )}
 
         </section>
+
+        <ClientProjectTracker />
 
       </main>
 
