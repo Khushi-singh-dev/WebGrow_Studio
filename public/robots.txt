@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://web-grow-studio.vercel.app/sitemap.xml
